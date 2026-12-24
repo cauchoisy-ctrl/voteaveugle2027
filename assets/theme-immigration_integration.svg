@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2b6e8c" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#e7f1f6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8f7f4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f8f7f4"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <circle cx="480" cy="270" r="245" fill="url(#glow)"/>
+  <!-- Orbit arcs -->
+  <ellipse cx="480" cy="270" rx="295" ry="120" fill="none" stroke="#2b6e8c" stroke-width="2" stroke-dasharray="8 8" transform="rotate(-12 480 270)" opacity="0.55"/>
+  <ellipse cx="480" cy="270" rx="270" ry="95" fill="none" stroke="#5ba8c8" stroke-width="1.6" stroke-dasharray="5 7" transform="rotate(14 480 270)" opacity="0.45"/>
+  <!-- Stylized Globe center -->
+  <g transform="translate(480 265)" stroke="#1e293b" stroke-width="3">
+    <circle r="138" fill="#5ba8c8"/>
+    <circle cx="-22" cy="-22" r="126" fill="#7bc0da" stroke="none" opacity="0.55"/>
+    <circle r="138" fill="none" stroke="#1e293b" stroke-width="3.2"/>
+    <!-- Abstract continents -->
+    <path d="M-78,-55 C-42,-82 8,-74 28,-42 C18,-10 -8,-2 -28,18 C-48,40 -42,78 -68,92 C-102,68 -118,8 -78,-55 Z" fill="#7bb5a5" stroke="#1e293b" stroke-width="2.4"/>
+    <path d="M44,-24 C78,-34 114,-10 118,28 C98,58 64,66 48,38 C32,12 22,-10 44,-24 Z" fill="#94c7b9" stroke="#1e293b" stroke-width="2.4"/>
+    <ellipse rx="62" ry="138" fill="none" stroke="#1e293b" stroke-width="1.8" opacity="0.45"/>
+    <line x1="-138" y1="0" x2="138" y2="0" stroke="#1e293b" stroke-width="1.8" opacity="0.45"/>
+    <path d="M-118,-68 Q0,-44 118,-68" fill="none" stroke="#1e293b" stroke-width="1.6" opacity="0.38"/>
+    <path d="M-118,68 Q0,44 118,68" fill="none" stroke="#1e293b" stroke-width="1.6" opacity="0.38"/>
+  </g>
+  <!-- Open blank passport left -->
+  <g transform="translate(195 305) rotate(-10)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <rect x="-74" y="-92" width="76" height="145" rx="6" fill="#1e293b"/>
+    <rect x="-2" y="-92" width="76" height="145" rx="6" fill="#2b6e8c"/>
+    <rect x="-64" y="-82" width="60" height="125" rx="3" fill="#f8f7f4" stroke-width="2"/>
+    <rect x="6" y="-82" width="58" height="125" rx="3" fill="#fdf9f1" stroke-width="2"/>
+    <circle cx="-34" cy="-35" r="18" fill="#e7f1f6" stroke-width="2"/>
+    <circle cx="35" cy="-42" r="16" fill="#e8c080" stroke-width="2"/>
+    <line x1="-54" y1="2" x2="-14" y2="2" stroke="#94a3b8" stroke-width="2.5"/>
+    <line x1="-54" y1="18" x2="-14" y2="18" stroke="#94a3b8" stroke-width="2.5"/>
+    <line x1="16" y1="0" x2="54" y2="0" stroke="#94a3b8" stroke-width="2.5"/>
+    <line x1="16" y1="16" x2="54" y2="16" stroke="#94a3b8" stroke-width="2.5"/>
+  </g>
+  <!-- Minimalist Compass Rose right (no letters) -->
+  <g transform="translate(765 255)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <circle r="76" fill="#ffffff"/>
+    <circle r="62" fill="#e7f1f6" stroke="#5ba8c8" stroke-width="1.8"/>
+    <polygon points="0,-54 14,0 0,14 -14,0" fill="#2b6e8c"/>
+    <polygon points="0,54 14,0 0,-14 -14,0" fill="#e8c080"/>
+    <polygon points="54,0 0,14 -14,0 0,-14" fill="#1e293b" opacity="0.18"/>
+    <circle r="9" fill="#f8f7f4" stroke="#1e293b" stroke-width="3"/>
+  </g>
+  <!-- Floating dots on orbit -->
+  <circle cx="290" cy="182" r="9" fill="#e8c080" stroke="#1e293b" stroke-width="2.4"/>
+  <circle cx="660" cy="368" r="9" fill="#7bb5a5" stroke="#1e293b" stroke-width="2.4"/>
+  <circle cx="615" cy="145" r="7" fill="#f8f7f4" stroke="#2b6e8c" stroke-width="2.6"/>
+  <line x1="100" y1="435" x2="860" y2="435" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+</svg>

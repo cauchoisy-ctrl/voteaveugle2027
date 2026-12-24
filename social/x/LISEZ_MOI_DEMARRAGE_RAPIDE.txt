@@ -1,0 +1,29 @@
+VOTEAVEUGLE 2027 — LANCEMENT DU COMPTE X (5 MIN)
+=================================================
+
+Tout est prêt dans ce dossier. Il ne vous reste que ces 4 gestes manuels
+(à faire depuis votre navigateur ou téléphone, sans automatisation) :
+
+1. CRÉER LE COMPTE
+   - Ouvrir https://x.com → Créer un compte
+   - E-mail : contact@voteaveugle2027.fr
+   - Ajouter ensuite un e-mail ou numéro personnel de secours (réglages sécurité)
+
+2. REMPLIR LE PROFIL (Profil → Éditer le profil)
+   - Identifiant (@) : voteaveugle2027
+   - Nom : VoteAveugle 2027
+   - Photo de profil : assets/avatar_x.png
+   - Image d'en-tête : assets/x-banner-1500x500.png  (1500x500 dédiée X)
+   - Site web : https://voteaveugle2027.fr/?src=x
+   - Bio : copier-coller depuis 01_profil_et_fil_epingle.md
+   - Enregistrer
+
+3. PUBLIER LE FIL DE BIENVENUE (3 messages liés)
+   - Copier les Messages 1, 2 et 3 depuis 01_profil_et_fil_epingle.md
+   - Cliquer sur « + » entre chaque message, puis « Tout poster »
+
+4. ÉPINGLER LE MESSAGE 1
+   - Menu « ... » sur le Message 1 → Épingler sur votre profil
+
+Ensuite, dites simplement « X est en ligne » pour passer à l'Étape 3
+(prise de contact avec les streamers Twitch/YouTube et les médias locaux).

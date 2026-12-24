@@ -1,0 +1,72 @@
+name: Veille nocturne VoteAveugle 2027
+
+on:
+  schedule:
+    # 02h00 heure de Paris en hiver (UTC+1) -> 01h00 UTC
+    # En heure d'été (UTC+2), passer à : '0 0 * * *'
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run nightly veille script
+        id: fetch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-neon' }}
+        run: node scripts/veille_nuit.mjs
+
+      - name: Open Pull Request if new entries found
+        if: steps.fetch.outputs.HAS_CHANGES == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ADDED_COUNT: ${{ steps.fetch.outputs.ADDED_COUNT }}
+        run: |
+          DATE_TAG="$(TZ=Europe/Paris date +%Y-%m-%d)"
+          BRANCH="veille/auto-${DATE_TAG}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/veille_candidats.csv data/veille_fetched_state.json data/veille_a_traiter.json
+          git commit -m "chore(veille): +${ADDED_COUNT} nouveauté(s) du ${DATE_TAG}"
+          git push --force-with-lease -u origin "$BRANCH"
+
+          BODY_FILE="$(mktemp)"
+          {
+            echo "## Veille automatique du ${DATE_TAG}"
+            echo ""
+            echo "**${ADDED_COUNT}** nouvelle(s) entrée(s) sourcée(s) détectée(s) sur les dernières 24 heures."
+            echo ""
+            echo "### Détails & URLs sources"
+            node -e "
+              const fs = require('fs');
+              const q = JSON.parse(fs.readFileSync('data/veille_a_traiter.json', 'utf8'));
+              for (const item of q) {
+                console.log('- **[' + item.section + ' / ' + item.id_ou_candidat + ']** ' + item.titre_ou_sujet + ' (' + item.source_date + ') — ' + item.source_url);
+              }
+            "
+            echo ""
+            echo "> Après relecture et intégration dans \`index.html\`, archiver la file via \`node scripts/veille_nuit.mjs --mark-processed\`."
+          } > "$BODY_FILE"
+
+          if gh pr view "$BRANCH" >/dev/null 2>&1; then
+            gh pr edit "$BRANCH" --body-file "$BODY_FILE"
+          else
+            gh pr create --base main --head "$BRANCH" \
+              --title "Veille auto ${DATE_TAG} (+${ADDED_COUNT} entrée(s))" \
+              --body-file "$BODY_FILE"
+          fi

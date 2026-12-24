@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2b6e8c" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#e7f1f6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8f7f4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f8f7f4"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <circle cx="480" cy="260" r="240" fill="url(#glow)"/>
+  <!-- Concentric arcs -->
+  <circle cx="480" cy="290" r="190" fill="none" stroke="#5ba8c8" stroke-width="1.5" stroke-dasharray="6 7" opacity="0.55"/>
+  <path d="M120 390 Q480 120 840 390" fill="none" stroke="#2b6e8c" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.35"/>
+  <!-- Sun -->
+  <circle cx="480" cy="165" r="46" fill="#f2cf8b" stroke="#1e293b" stroke-width="3"/>
+  <g stroke="#e8b86d" stroke-width="3" stroke-linecap="round">
+    <line x1="480" y1="92" x2="480" y2="108"/>
+    <line x1="418" y1="120" x2="430" y2="130"/>
+    <line x1="542" y1="120" x2="530" y2="130"/>
+    <line x1="398" y1="168" x2="416" y2="168"/>
+    <line x1="544" y1="168" x2="562" y2="168"/>
+  </g>
+  <!-- Distant rolling hills -->
+  <path d="M60 430 Q220 320 420 390 T880 395 L880 440 L60 440 Z" fill="#c7ddd6" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M130 430 Q360 350 560 410 T860 415 L860 440 L130 440 Z" fill="#7bb5a5" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- River -->
+  <path d="M390 440 Q460 415 510 440 Z" fill="#5ba8c8" stroke="#1e293b" stroke-width="2"/>
+  <!-- Wind turbine left -->
+  <g stroke="#1e293b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M225 405 L231 235 L239 235 L245 405 Z" fill="#e7f1f6"/>
+    <path d="M235 235 L235 145 L246 158 L239 235 Z" fill="#ffffff"/>
+    <path d="M235 235 L158 278 L168 290 L238 242 Z" fill="#ffffff"/>
+    <path d="M235 235 L308 278 L299 290 L233 242 Z" fill="#ffffff"/>
+    <circle cx="235" cy="235" r="9" fill="#2b6e8c"/>
+  </g>
+  <!-- Smaller turbine -->
+  <g stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M312 395 L316 285 L322 285 L326 395 Z" fill="#e7f1f6"/>
+    <path d="M319 285 L319 225 L327 236 L321 285 Z" fill="#ffffff"/>
+    <path d="M319 285 L268 314 L274 323 L321 290 Z" fill="#ffffff"/>
+    <path d="M319 285 L368 314 L362 323 L317 290 Z" fill="#ffffff"/>
+    <circle cx="319" cy="285" r="6.5" fill="#5ba8c8"/>
+  </g>
+  <!-- Solar panels center-left -->
+  <g stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round">
+    <rect x="370" y="388" width="12" height="36" fill="#475569"/>
+    <polygon points="315,392 340,342 440,342 415,392" fill="#2b6e8c"/>
+    <line x1="348" y1="342" x2="323" y2="392" stroke="#9fd0e3" stroke-width="1.8"/>
+    <line x1="378" y1="342" x2="353" y2="392" stroke="#9fd0e3" stroke-width="1.8"/>
+    <line x1="408" y1="342" x2="383" y2="392" stroke="#9fd0e3" stroke-width="1.8"/>
+    <line x1="328" y1="367" x2="428" y2="367" stroke="#9fd0e3" stroke-width="1.8"/>
+  </g>
+  <!-- Stylized cooling tower (neutral nuclear representation) -->
+  <g stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <path d="M645 200 C618 205 602 182 615 162 C628 145 654 148 666 164 C682 150 712 156 718 178 C722 195 706 205 692 204 Z" fill="#e7f1f6" stroke="#5ba8c8" stroke-width="2.4"/>
+    <path d="M618 232 Q634 328 598 422 L738 422 Q702 328 718 232 Z" fill="#e2e8f0"/>
+    <path d="M674 232 Q668 328 696 422 L738 422 Q702 328 718 232 Z" fill="#cbd5e1" stroke="none"/>
+    <path d="M618 232 Q634 328 598 422 L738 422 Q702 328 718 232 Z" fill="none" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="668" cy="232" rx="50" ry="9" fill="#94a3b8" stroke="#1e293b" stroke-width="2.8"/>
+  </g>
+  <!-- Trees -->
+  <g stroke="#1e293b" stroke-width="2.6">
+    <line x1="510" y1="395" x2="510" y2="432" stroke-width="4"/>
+    <circle cx="510" cy="365" r="32" fill="#7bb5a5"/>
+    <circle cx="489" cy="378" r="20" fill="#9ccabf"/>
+    <line x1="782" y1="382" x2="782" y2="430" stroke-width="4"/>
+    <circle cx="782" cy="348" r="38" fill="#5da08f"/>
+    <circle cx="805" cy="362" r="22" fill="#7bb5a5"/>
+  </g>
+  <!-- Leaf emblem floating -->
+  <g transform="translate(480 250)">
+    <path d="M0 32 C-24 14 -24 -16 0 -28 C24 -16 24 14 0 32 Z" fill="#7bb5a5" stroke="#1e293b" stroke-width="3"/>
+    <line x1="0" y1="30" x2="0" y2="-18" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M0 10 L-10 2 M0 -2 L10 -10" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Baseline -->
+  <line x1="90" y1="440" x2="870" y2="440" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

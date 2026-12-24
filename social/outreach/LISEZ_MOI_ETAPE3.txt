@@ -1,0 +1,17 @@
+VOTEAVEUGLE 2027 — ÉTAPE 3 : STREAMERS & MÉDIAS LOCAUX
+=====================================================
+
+Contenu du dossier :
+- 01_emails_streamers_twitch_youtube.md : 3 modèles d'e-mails + 1 DM court + 1 relance douce (J+7)
+- 02_dossier_presse_medias_locaux.md    : e-mail rédaction + fiche presse 1 page prête à copier
+- 03_suivi_contacts.csv                 : tableau de suivi (ouvrable dans Numbers / Excel / Google Sheets)
+
+Plan d'action simple (15 min/semaine) :
+1. Remplir 5 à 10 lignes dans 03_suivi_contacts.csv (uniquement des contacts publics / pro).
+   - Commencer par des créateurs petits/moyens et 2-3 médias ou radios locales proches de chez vous.
+   - Varier les profils pour rester strictement neutre.
+2. Envoyer depuis contact@voteaveugle2027.fr (ou en DM depuis @voteaveugle2027).
+   - Conserver le paramètre ?src=twitch, ?src=youtube ou ?src=presse pour mesurer les visites sans cookie.
+3. Noter la date d'envoi et le statut dans 03_suivi_contacts.csv.
+4. Une seule relance possible à J+7 si pas de réponse.
+5. Respecter la réserve électorale : pause des tendances agrégées les 17-18 avril et 1er-2 mai 2027.

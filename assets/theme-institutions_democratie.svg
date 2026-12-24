@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2b6e8c" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#e7f1f6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8f7f4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f8f7f4"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <circle cx="480" cy="255" r="245" fill="url(#glow)"/>
+  <!-- Hemicycle arcs -->
+  <g stroke="#1e293b" stroke-width="2.6">
+    <path d="M175 415 A305 235 0 0 1 785 415" fill="none" stroke="#cbd5e1" stroke-width="24"/>
+    <path d="M225 415 A255 190 0 0 1 735 415" fill="none" stroke="#5ba8c8" stroke-width="22"/>
+    <path d="M275 415 A205 148 0 0 1 685 415" fill="none" stroke="#2b6e8c" stroke-width="22"/>
+    <path d="M325 415 A155 106 0 0 1 635 415" fill="none" stroke="#1e293b" stroke-width="20"/>
+    <path d="M163 415 A317 247 0 0 1 797 415" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.45"/>
+  </g>
+  <!-- Center neoclassical dome behind ballot -->
+  <g transform="translate(480 230)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <path d="M-85,40 A85 75 0 0 1 85 40 Z" fill="#e7f1f6"/>
+    <rect x="-12" y="-58" width="24" height="24" rx="4" fill="#2b6e8c"/>
+    <rect x="-98" y="38" width="196" height="18" rx="4" fill="#2b6e8c"/>
+  </g>
+  <!-- Ballot box center foreground -->
+  <g transform="translate(480 355)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <!-- Floating envelope -->
+    <g transform="translate(0 -92) rotate(-7)">
+      <rect x="-46" y="-29" width="92" height="58" rx="4" fill="#ffffff"/>
+      <path d="M-46,-29 L0,6 L46,-29" fill="none"/>
+    </g>
+    <rect x="-78" y="-32" width="156" height="92" rx="6" fill="#d9ebf3" fill-opacity="0.92"/>
+    <rect x="-86" y="-44" width="172" height="16" rx="4" fill="#2b6e8c"/>
+    <rect x="-32" y="-39" width="64" height="6" rx="3" fill="#0f172a"/>
+    <!-- Subtle tricolor base ribbon -->
+    <rect x="-78" y="48" width="52" height="8" fill="#000091" stroke="none"/>
+    <rect x="-26" y="48" width="52" height="8" fill="#ffffff" stroke="none"/>
+    <rect x="26" y="48" width="52" height="8" fill="#c81e2b" stroke="none"/>
+    <rect x="-78" y="48" width="156" height="8" fill="none" stroke="#1e293b" stroke-width="2"/>
+  </g>
+  <!-- Open constitution book right -->
+  <g transform="translate(745 365) rotate(6)" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M-66,-36 Q-33,-46 0,-32 L0,48 Q-33,36 -66,46 Z" fill="#ffffff"/>
+    <path d="M66,-36 Q33,-46 0,-32 L0,48 Q33,36 66,46 Z" fill="#fdf8ef"/>
+    <rect x="-3" y="-34" width="6" height="90" fill="#c81e2b" stroke="none"/>
+    <line x1="-50" y1="-12" x2="-14" y2="-6" stroke="#94a3b8" stroke-width="2.2"/>
+    <line x1="-50" y1="6" x2="-14" y2="12" stroke="#94a3b8" stroke-width="2.2"/>
+    <line x1="14" y1="-6" x2="50" y2="-12" stroke="#94a3b8" stroke-width="2.2"/>
+    <line x1="14" y1="12" x2="50" y2="6" stroke="#94a3b8" stroke-width="2.2"/>
+  </g>
+  <line x1="110" y1="420" x2="850" y2="420" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+# Environnement & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# OS & éditeurs
+.DS_Store
+Thumbs.db
+node_modules/
+.netlify/
+*.log

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Communiqué de presse — VoteAveugle 2027</title>
+  <style>
+    :root {
+      --navy-deep: #0f172a;
+      --navy: #1e293b;
+      --petrol: #2b6e8c;
+      --petrol-soft: #e7f1f6;
+      --bg: #ffffff;
+      --paper: #f8f7f4;
+      --text: #161b22;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #d6dce5;
+      --rouge: #c81e2b;
+      --emerald: #0f766e;
+      --emerald-soft: #e6f4f2;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Avenir Next", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: Georgia, "Charter", "Times New Roman", Times, serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 8.2pt;
+      line-height: 1.33;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 9mm 13mm 8mm 13mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .tricolor-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5mm;
+      background: linear-gradient(90deg, #000091 0%, #000091 33.33%, #ffffff 33.33%, #ffffff 66.66%, #e1000f 66.66%, #e1000f 100%);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 4.5mm;
+      border-bottom: 1.5pt solid var(--navy-deep);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+    }
+
+    .brand img {
+      width: 13mm;
+      height: 13mm;
+      border-radius: 50%;
+      border: 1pt solid var(--navy-deep);
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 16pt;
+      font-weight: 700;
+      color: var(--navy-deep);
+      line-height: 1.05;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 7.2pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--petrol);
+      margin-top: 0.8mm;
+    }
+
+    .meta-right {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 7.4pt;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .meta-right .badge {
+      display: inline-block;
+      background: var(--navy-deep);
+      color: #ffffff;
+      padding: 1.2mm 3mm;
+      border-radius: 2pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1mm;
+    }
+
+    .hero {
+      margin-top: 3.8mm;
+      margin-bottom: 3mm;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--rouge);
+      margin-bottom: 1.4mm;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 18.5pt;
+      line-height: 1.12;
+      color: var(--navy-deep);
+      letter-spacing: -0.015em;
+      margin-bottom: 2mm;
+    }
+
+    .chapeau {
+      font-size: 9.5pt;
+      line-height: 1.38;
+      color: var(--navy);
+      font-weight: 500;
+      padding-left: 3.2mm;
+      border-left: 2.5pt solid var(--petrol);
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.5mm;
+      margin: 3mm 0 3.5mm 0;
+    }
+
+    .stat {
+      background: var(--paper);
+      border: 0.75pt solid var(--border);
+      border-top: 2pt solid var(--petrol);
+      border-radius: 3pt;
+      padding: 2.2mm 2.5mm;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 12pt;
+      color: var(--navy-deep);
+      line-height: 1.1;
+    }
+
+    .stat span {
+      font-family: var(--font-mono);
+      font-size: 6.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 5mm;
+      margin-bottom: 3mm;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 11pt;
+      color: var(--navy-deep);
+      margin-bottom: 1.6mm;
+      padding-bottom: 0.8mm;
+      border-bottom: 0.75pt solid var(--border);
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 2mm;
+      text-align: left;
+    }
+
+    .box {
+      background: var(--paper);
+      border: 0.75pt solid var(--border);
+      border-radius: 4pt;
+      padding: 2.8mm 3.4mm;
+      margin-bottom: 2.8mm;
+    }
+
+    .box.dark {
+      background: var(--navy-deep);
+      color: #f8fafc;
+      border-color: var(--navy-deep);
+    }
+
+    .box.dark h2 {
+      color: #7cc0dc;
+      border-bottom-color: rgba(124, 192, 220, 0.35);
+    }
+
+    .box.dark p, .box.dark li {
+      color: #e2e8f0;
+    }
+
+    ul.clean {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    ul.clean li {
+      padding-left: 3.2mm;
+      position: relative;
+      font-size: 8.2pt;
+      line-height: 1.32;
+    }
+
+    ul.clean li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.6mm;
+      width: 1.5mm;
+      height: 1.5mm;
+      background: var(--petrol);
+      border-radius: 1pt;
+    }
+
+    .box.dark ul.clean li::before {
+      background: #7cc0dc;
+    }
+
+    .callout-b2b {
+      background: var(--petrol-soft);
+      border: 0.8pt solid rgba(43, 110, 140, 0.35);
+      border-left: 3pt solid var(--petrol);
+      border-radius: 4pt;
+      padding: 2.5mm 3.8mm;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 4mm;
+      align-items: center;
+      margin-top: 0;
+    }
+
+    .callout-b2b h3 {
+      font-family: var(--font-serif);
+      font-size: 10pt;
+      color: var(--navy-deep);
+      margin-bottom: 0.8mm;
+    }
+
+    .callout-b2b p {
+      font-size: 8.1pt;
+      line-height: 1.32;
+      margin-bottom: 0;
+      color: var(--navy);
+    }
+
+    .contact-card {
+      background: #ffffff;
+      border: 0.75pt solid var(--border);
+      border-radius: 3pt;
+      padding: 2.2mm 3mm;
+      font-family: var(--font-mono);
+      font-size: 7.3pt;
+      line-height: 1.48;
+      color: var(--navy-deep);
+    }
+
+    .contact-card strong {
+      color: var(--petrol);
+      display: inline-block;
+      min-width: 14mm;
+    }
+
+    .footer {
+      border-top: 1pt solid var(--border);
+      padding-top: 2mm;
+      margin-top: 1.5mm;
+      font-size: 6.9pt;
+      color: var(--text-muted);
+      line-height: 1.3;
+      display: flex;
+      justify-content: space-between;
+      gap: 5mm;
+      align-items: flex-end;
+    }
+
+    .footer-legal {
+      max-width: 138mm;
+    }
+
+    .footer-links {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="tricolor-bar"></div>
+
+    <div>
+      <header class="header">
+        <div class="brand">
+          <img src="../../assets/avatar.png" alt="VoteAveugle 2027">
+          <div>
+            <div class="brand-title">VoteAveugle 2027</div>
+            <div class="brand-sub">Initiative citoyenne indépendante • Civic-Tech</div>
+          </div>
+        </div>
+        <div class="meta-right">
+          <div class="badge">Communiqué de presse</div><br>
+          Diffusion immédiate — Décembre 2026<br>
+          Contact : contact@voteaveugle2027.fr
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="kicker">Présidentielle 2027 • Outil citoyen • Vie privée</div>
+        <h1>VoteAveugle 2027 : un comparateur présidentiel à l'aveugle, sans compte, sans publicité et sans cookie</h1>
+        <p class="chapeau">
+          Face à la polarisation des débats et à la défiance envers la collecte de données en ligne, VoteAveugle 2027 propose aux électeurs de comparer les 13 programmes déclarés à partir de 15 ou 30 cas concrets du quotidien — sans jamais afficher de nom ni d'étiquette politique avant le résultat final.
+        </p>
+      </section>
+
+      <section class="stats-strip">
+        <div class="stat">
+          <strong>13</strong>
+          <span>Candidats (ordre alphabétique)</span>
+        </div>
+        <div class="stat">
+          <strong>15 ou 30</strong>
+          <span>Cas concrets du quotidien</span>
+        </div>
+        <div class="stat">
+          <strong>100 %</strong>
+          <span>Calcul côté navigateur</span>
+        </div>
+        <div class="stat">
+          <strong>0 pub • 0 cookie</strong>
+          <span>Privacy-by-Design</span>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div>
+          <h2>Comparer les idées avant les visages</h2>
+          <p>
+            Accessible gratuitement sur ordinateur et mobile à l'adresse <strong>voteaveugle2027.fr</strong>, VoteAveugle 2027 supprime l'effet de notoriété et les réflexes partisans pendant toute la durée du parcours. Les utilisateurs répondent à des situations concrètes (fiche de paie, logement, santé, retraites, écologie, sécurité, éducation, Europe) puis découvrent leur compatibilité chiffrée avec les 13 candidats déclarés.
+          </p>
+          <p>
+            Les fiches sont actualisées en continu à partir des programmes et déclarations officielles sourcées. La liste sera définitivement alignée sur les candidats qualifiés dès le <strong>13 mars 2027</strong>, au lendemain de la clôture officielle des 500 parrainages du 12 mars.
+          </p>
+
+          <h2 style="margin-top: 3.5mm;">L'innovation éditoriale : le « Comparatif Miroir »</h2>
+          <p>
+            Un même choix politique peut être perçu très différemment selon sa formulation. VoteAveugle 2027 intègre donc deux lectures complémentaires :
+          </p>
+          <ul class="clean" style="margin-bottom: 2.5mm;">
+            <li><strong>Mode « Vie quotidienne »</strong> : des cas pratiques en langage clair, sans jargon institutionnel.</li>
+            <li><strong>Mode « Programmes &amp; Lois »</strong> : les mesures officielles et réformes chiffrées sourcées.</li>
+          </ul>
+          <p>
+            En complétant les deux parcours, l'utilisateur débloque un <strong>Comparatif Miroir</strong> calculé localement dans son navigateur, qui mesure si le vocabulaire politique fait varier ses choix.
+          </p>
+        </div>
+
+        <div>
+          <div class="box dark">
+            <h2>Garanties RGPD &amp; neutralité</h2>
+            <ul class="clean">
+              <li><strong>Article 9 du RGPD</strong> : 100 % du calcul est exécuté côté navigateur. Aucune opinion politique personnelle n'est stockée ni rattachée à une identité.</li>
+              <li><strong>Règlement (UE) 2024/900</strong> : zéro publicité politique sponsorisée, zéro ciblage, zéro cookie publicitaire.</li>
+              <li><strong>Égalité de traitement</strong> : 13 candidats classés par ordre alphabétique strict, sans pondération cachée.</li>
+              <li><strong>Transparence</strong> : algorithme ouvert et vérifiable ; toute imprécision sourcée peut être signalée à <em>contact@voteaveugle2027.fr</em>.</li>
+              <li><strong>Financement indépendant</strong> : accès gratuit, soutenu uniquement par des dons volontaires sur Tipeee (<em>fr.tipeee.com/voteaveugle-2027</em>).</li>
+            </ul>
+          </div>
+
+          <div class="box">
+            <h2>Jalons de la campagne 2027</h2>
+            <ul class="clean">
+              <li><strong>Décembre 2026</strong> : ouverture publique (13 candidats déclarés, 15 ou 30 cas concrets).</li>
+              <li><strong>12–13 mars 2027</strong> : alignement définitif après la clôture des 500 parrainages.</li>
+              <li><strong>17–18 avril &amp; 1er–2 mai 2027</strong> : respect strict de la réserve électorale (aucune publication de tendances agrégées).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    <div class="callout-b2b">
+        <div>
+          <h3>Médias, PQR, podcasts &amp; établissements : intégration marque blanche</h3>
+          <p>
+            VoteAveugle 2027 est disponible en intégration légère (<strong>iframe personnalisable</strong> aux couleurs de votre rédaction ou campus) et via liens dédiés sans cookie (<code>?src=</code>). Un format clé en main pour animer un débat citoyen neutre avant et après la liste officielle du 12 mars 2027.
+          </p>
+        </div>
+        <div class="contact-card">
+          <div><strong>Presse</strong> contact@voteaveugle2027.fr</div>
+          <div><strong>Site</strong> https://voteaveugle2027.fr</div>
+          <div><strong>Réseaux</strong> @voteaveugle2027</div>
+          <div><strong>Kit HD</strong> avatar.png / og-image.png</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-legal">
+        <strong>Mention légale (loi du 19 juillet 1977) :</strong> VoteAveugle 2027 constitue une consultation citoyenne participative sur base volontaire et un comparateur individuel à l'aveugle. Les résultats ne sont pas représentatifs de l'électorat français et ne constituent pas un sondage au sens de la loi du 19 juillet 1977.
+      </div>
+      <div class="footer-links">
+        voteaveugle2027.fr<br>
+        Page 1 / 1
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

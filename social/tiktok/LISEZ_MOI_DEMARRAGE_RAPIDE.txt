@@ -1,0 +1,27 @@
+========================================================================
+PACK COMPLET TIKTOK @voteaveugle2027 — PRÊT POUR GOOGLE ANTIGRAVITY
+========================================================================
+
+COMMENT UTILISER CE PACK EN 3 ÉTAPES :
+
+1. DÉCOMPRESSEZ ce dossier directement à la racine de votre projet local
+   `site-voteaveugle/` afin d'obtenir le chemin :
+   site-voteaveugle/social/tiktok/
+
+2. OUVREZ Google Antigravity sur votre dossier `site-voteaveugle/`.
+
+3. COPIEZ-COLLEZ le contenu du fichier :
+   `social/tiktok/00_PROMPT_ANTIGRAVITY_TIKTOK.md`
+   (ou tapez simplement dans Antigravity :
+   "Lis et exécute intégralement le fichier social/tiktok/00_PROMPT_ANTIGRAVITY_TIKTOK.md")
+
+CONTENU INCLUS DANS CE PACK :
+- 00_PROMPT_ANTIGRAVITY_TIKTOK.md  : Prompt Maître prêt à exécuter par Antigravity
+- 01_profil_tiktok.md              : Configuration exacte du compte (@voteaveugle2027)
+- 02_carrousel_epingle_textes.md   : Textes des 6 slides + légende + 1er commentaire épinglé
+- 03_scripts_videos_et_legendes.md : Scripts voix off + légendes + conseils audio pour les 3 vidéos
+- 04_moderation_neutre.md          : 6 réponses neutres prêtes à copier-coller
+- 05_planning_metricool_tiktok.csv : Planning CSV prêt à importer dans Metricool / TikTok Studio
+- assets/avatar_tiktok.png         : Photo de profil carrée HD (1024x1024)
+- slides/slide_01..06.png          : 6 visuels HD 1080x1920 du Carrousel Photo épinglé
+- videos/video_01..03.mp4          : 3 vidéos verticales 9:16 prêtes à publier (ajoutez un son tendance dans TikTok ou votre voix off dans CapCut)

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2b6e8c" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#e7f1f6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8f7f4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f8f7f4"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <circle cx="480" cy="255" r="245" fill="url(#glow)"/>
+  <!-- Rolling hills -->
+  <path d="M70 420 Q240 285 450 375 T890 365 L890 430 L70 430 Z" fill="#cde1da" stroke="#1e293b" stroke-width="2.6"/>
+  <path d="M70 425 Q300 345 550 398 T890 392 L890 430 L70 430 Z" fill="#88bead" stroke="#1e293b" stroke-width="2.6"/>
+  <!-- Rural village house left -->
+  <g transform="translate(215 350)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <rect x="-52" y="-12" width="104" height="72" fill="#fdf9f1"/>
+    <polygon points="-64,-12 0,-62 64,-12" fill="#d99a72"/>
+    <rect x="-12" y="22" width="24" height="38" fill="#2b6e8c"/>
+    <rect x="-40" y="6" width="20" height="20" fill="#5ba8c8"/>
+    <rect x="20" y="6" width="20" height="20" fill="#5ba8c8"/>
+    <rect x="28" y="-54" width="14" height="24" fill="#d99a72"/>
+  </g>
+  <!-- Viaduct / train link center -->
+  <g stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M310 385 L590 385 L590 418 L560 418 A22 22 0 0 0 516 418 L480 418 A22 22 0 0 0 436 418 L400 418 A22 22 0 0 0 356 418 L310 418 Z" fill="#e7f1f6"/>
+    <!-- Sleek train -->
+    <rect x="372" y="348" width="154" height="34" rx="14" fill="#2b6e8c"/>
+    <rect x="392" y="357" width="24" height="12" rx="3" fill="#e7f1f6"/>
+    <rect x="424" y="357" width="24" height="12" rx="3" fill="#e7f1f6"/>
+    <rect x="456" y="357" width="24" height="12" rx="3" fill="#e7f1f6"/>
+    <rect x="488" y="357" width="22" height="12" rx="3" fill="#f0c578"/>
+  </g>
+  <!-- Urban apartment buildings right -->
+  <g transform="translate(715 340)" stroke="#1e293b" stroke-width="3" stroke-linejoin="round">
+    <rect x="-100" y="-110" width="96" height="190" rx="4" fill="#e7f1f6"/>
+    <rect x="-18" y="-65" width="96" height="145" rx="4" fill="#2b6e8c"/>
+    <g fill="#f0c578" stroke-width="2">
+      <rect x="-82" y="-88" width="22" height="24" rx="2"/>
+      <rect x="-46" y="-88" width="22" height="24" rx="2"/>
+      <rect x="-82" y="-48" width="22" height="24" rx="2"/>
+      <rect x="-46" y="-48" width="22" height="24" rx="2"/>
+      <rect x="-82" y="-8" width="22" height="24" rx="2"/>
+      <rect x="-46" y="-8" width="22" height="24" rx="2"/>
+      <rect x="2" y="-42" width="22" height="24" rx="2" fill="#e7f1f6"/>
+      <rect x="38" y="-42" width="22" height="24" rx="2"/>
+      <rect x="2" y="-2" width="22" height="24" rx="2"/>
+      <rect x="38" y="-2" width="22" height="24" rx="2" fill="#e7f1f6"/>
+      <rect x="18" y="42" width="26" height="38" fill="#1e293b"/>
+    </g>
+  </g>
+  <!-- Floating brass house key top center -->
+  <g transform="translate(465 168) rotate(-22)" stroke="#1e293b" stroke-width="3.2" stroke-linejoin="round">
+    <circle cx="-42" cy="0" r="32" fill="#e8c080"/>
+    <circle cx="-42" cy="0" r="13" fill="#f8f7f4"/>
+    <rect x="-12" y="-9" width="96" height="18" rx="6" fill="#e8c080"/>
+    <rect x="44" y="9" width="12" height="22" rx="2" fill="#e8c080"/>
+    <rect x="64" y="9" width="12" height="16" rx="2" fill="#e8c080"/>
+  </g>
+  <!-- Tree accents -->
+  <g stroke="#1e293b" stroke-width="2.6">
+    <line x1="120" y1="382" x2="120" y2="424" stroke-width="4"/>
+    <circle cx="120" cy="355" r="28" fill="#7bb5a5"/>
+    <line x1="842" y1="384" x2="842" y2="424" stroke-width="4"/>
+    <circle cx="842" cy="360" r="26" fill="#5da08f"/>
+  </g>
+  <line x1="70" y1="430" x2="890" y2="430" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
