@@ -22,6 +22,33 @@
   <meta name="twitter:title" content="VoteAveugle 2027 — Et si vous votiez pour un programme, pas pour une tête ?">
   <meta name="twitter:description" content="7 questions aléatoires tirées parmi 45 cas concrets sur 10 thèmes, révélation immédiate et Élection Parallèle collective. Gratuit, 0 pub, 0 cookie.">
   <meta name="twitter:image" content="https://voteaveugle2027.fr/assets/og-image.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "VoteAveugle 2027",
+      "alternateName": "Vote Aveugle 2027",
+      "url": "https://voteaveugle2027.fr/",
+      "inLanguage": "fr-FR",
+      "description": "Comparateur citoyen de programmes présidentiels 2027 à l'aveugle : 7 questions aléatoires tirées parmi 45 cas concrets sur 10 thèmes, sans nom ni parti avant votre clic. Gratuit, 0 pub, 0 cookie.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "VoteAveugle 2027",
+        "url": "https://voteaveugle2027.fr/",
+        "logo": "https://voteaveugle2027.fr/assets/logo.png",
+        "email": "contact@voteaveugle2027.fr",
+        "sameAs": [
+          "https://www.instagram.com/voteaveugle2027/",
+          "https://www.tiktok.com/@voteaveugle2027",
+          "https://x.com/voteaveugle2027",
+          "https://www.facebook.com/profile.php?id=61598014490880",
+          "https://www.linkedin.com/company/147156061/",
+          "https://www.reddit.com/user/voteaveugle2027/",
+          "https://fr.tipeee.com/voteaveugle-2027/"
+        ]
+      }
+    }
+  </script>
   <link id="dynamic-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='21.3' height='64' x='0' fill='%23000091'/%3E%3Crect width='21.4' height='64' x='21.3' fill='%23ffffff'/%3E%3Crect width='21.3' height='64' x='42.7' fill='%23e1000f'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23161616' stroke-width='3'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -514,6 +541,35 @@
     }
     .theme-stat-pct { font-size: 1.05rem; font-weight: 700; color: var(--bleu); }
 
+    /* Compact zero-SDK Share Bar */
+    .share-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      padding: 0.7rem 0.9rem;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(43, 110, 140, 0.32);
+      background: var(--bg-subtle);
+      margin-bottom: 0.95rem;
+    }
+    .share-bar-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+    }
+    .share-btns {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+    .share-btns a { text-decoration: none; }
+
     /* Question detail list */
     .detail-list { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 0.65rem; }
     .detail-item {
@@ -699,7 +755,11 @@
         </div>
 
         <!-- Contenu dynamique : Question / Révélation / Bilan final 7/7 -->
-        <div class="card-pad" id="quiz-stage"></div>
+        <div class="card-pad" id="quiz-stage">
+          <h1>VoteAveugle 2027 — Comparez les programmes à l'aveugle</h1>
+          <p>Répondez à 7 questions aléatoires tirées parmi 45 cas concrets sur 10 thèmes de la présidentielle 2027, sans nom ni parti avant votre clic. Gratuit, sans publicité et sans cookie.</p>
+          <p><a href="/methodologie/">Méthodologie</a> · <a href="/pouvoir-achat/">Pouvoir d'achat</a> · <a href="/retraites/">Retraites</a> · <a href="/logement/">Logement</a> · <a href="/faq/">FAQ</a></p>
+        </div>
       </div>
     </section>
 
@@ -715,7 +775,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-row">
-        <span><strong>VoteAveugle 2027</strong> — Consultation citoyenne participative sur base volontaire, non représentative de l'électorat français (loi du 19 juillet 1977).</span>
+        <span><strong>VoteAveugle 2027</strong> — Consultation citoyenne participative sur base volontaire, non représentative de l'électorat français (loi du 19 juillet 1977). · <a href="/methodologie/" style="color:inherit;text-decoration:underline;">Méthodologie</a> · <a href="/pouvoir-achat/" style="color:inherit;text-decoration:underline;">Pouvoir d'achat</a> · <a href="/retraites/" style="color:inherit;text-decoration:underline;">Retraites</a> · <a href="/logement/" style="color:inherit;text-decoration:underline;">Logement</a> · <a href="/faq/" style="color:inherit;text-decoration:underline;">FAQ</a></span>
         <div class="footer-socials">
           <a href="https://www.instagram.com/voteaveugle2027/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;"><button type="button" class="btn-sm"><span class="nav-icon" data-icon="instagram"></span> <span class="hide-xs">Instagram</span></button></a>
           <a href="https://www.tiktok.com/@voteaveugle2027" target="_blank" rel="noopener noreferrer" style="text-decoration:none;"><button type="button" class="btn-sm"><span class="nav-icon" data-icon="tiktok"></span> <span class="hide-xs">TikTok</span></button></a>
@@ -733,6 +793,7 @@
         <a href="javascript:void(0)" onclick="app.openLegalModal('rgpd')">RGPD &amp; UE 2024/900</a>
         <a href="javascript:void(0)" onclick="app.openLegalModal('loi1977')">Loi du 19 juil. 1977</a>
         <a href="https://voteaveugle2027.fr/" target="_blank" rel="noopener noreferrer">voteaveugle2027.fr</a>
+        <a href="javascript:void(0)" onclick="app.shareNative('site')" style="font-weight:600;">Partager le site</a>
         <span style="color:var(--text-muted);">Mise à jour : <span id="footer-last-updated">25 décembre 2026</span></span>
         <a href="javascript:void(0)" onclick="app.resetAllData()" style="color:var(--rouge);">Effacer mes données locales</a>
       </div>
@@ -868,6 +929,8 @@
       linkedin: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>',
       reddit: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="6"/><circle cx="19" cy="7" r="1.5"/><path d="M12 7l2-3 4 2"/><circle cx="9.8" cy="12.5" r=".6" fill="currentColor"/><circle cx="14.2" cy="12.5" r=".6" fill="currentColor"/><path d="M9.5 15.5c.8.7 1.6 1 2.5 1s1.7-.3 2.5-1"/></svg>',
       globe: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      share: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>',
+      whatsapp: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>',
       shield: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
       play: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>',
       info: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>',
@@ -3408,7 +3471,7 @@
             </div>
             <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
               <button type="button" class="btn-sm btn-primary" onclick="app.downloadResultsPNG()">${ICONS.download} Carte PNG</button>
-              <button type="button" class="btn-sm" onclick="app.copyShareText()">${ICONS.copy} Partager</button>
+              <button type="button" class="btn-sm" onclick="app.shareNative('result')">${ICONS.share} Partager</button>
               <button type="button" class="btn-sm" onclick="app.startNewSession(true)">7 nouvelles questions</button>
             </div>
           </div>
@@ -3423,6 +3486,8 @@
               </div>
             `).join('')}
           </div>
+
+          ${this.renderShareBarHTML('result')}
 
           <div class="card-subtle" style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:0.95rem;">
             <span style="font-size:0.86rem;">
@@ -3566,6 +3631,9 @@
               <h1>Élection Parallèle 2027</h1>
               <p class="q-scene">Même lecture que vos résultats personnels, mais agrégée sur tous les bulletins anonymes déposés (<strong>${data.total}</strong> bulletin${data.total > 1 ? 's' : ''}).</p>
             </div>
+            <button type="button" class="btn-sm" onclick="app.shareNative('site')" style="flex-shrink:0;">
+              ${ICONS.share} <span class="hide-xs">Partager le site</span>
+            </button>
           </div>
 
           ${freeze ? `
@@ -3692,21 +3760,76 @@
       },
 
       /* =====================================================================
-         PARTAGE & EXPORT CARTE PNG 1080×1350
+         PARTAGE NATIF (ZÉRO SDK, ?src=share) & EXPORT CARTE PNG 1080×1350
          ===================================================================== */
-      copyShareText() {
-        const ranking = this.computeRanking();
-        const top3 = ranking.slice(0, 3);
-        const text = `Mon résultat VoteAveugle 2027 (${this.getAnsweredEntries().length} questions aléatoires) :\n` +
+      getShareUrl() {
+        return 'https://voteaveugle2027.fr/?src=share';
+      },
+
+      buildSiteShareText() {
+        return `Et si vous votiez pour un programme, pas pour une tête en 2027 ?\n7 questions aléatoires à l'aveugle sur ${QUESTIONS.length} cas concrets, sans nom ni parti avant votre clic (gratuit, 0 pub, 0 cookie).`;
+      },
+
+      buildResultShareText() {
+        const answered = this.getAnsweredEntries();
+        if (!answered.length) return this.buildSiteShareText();
+        const top3 = this.computeRanking().slice(0, 3);
+        return `Mon résultat VoteAveugle 2027 (${answered.length} questions aléatoires) :\n` +
           top3.map((c, i) => `${i + 1}. ${c.name} (${c.party}) : ${c.score} %`).join('\n') +
-          `\nTest citoyen à l'aveugle, gratuit, 0 pub, 0 cookie : ${APP_CONFIG.SITE_URL}\nRéseaux : @voteaveugle2027 (Instagram, TikTok, X, Reddit, Facebook, LinkedIn)`;
+          `\nTestez votre propre profil à l'aveugle (0 pub, 0 cookie) :`;
+      },
+
+      renderShareBarHTML(mode = 'result') {
+        const shareUrl = this.getShareUrl();
+        const shareText = mode === 'result' ? this.buildResultShareText() : this.buildSiteShareText();
+        const fullText = `${shareText} ${shareUrl}`;
+        const waHref = `https://wa.me/?text=${encodeURIComponent(fullText)}`;
+        const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}`;
+        const fbHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+        const liHref = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`;
+
+        return `
+          <div class="share-bar">
+            <span class="share-bar-label">${ICONS.share} ${mode === 'result' ? 'Partager mon résultat' : 'Partager le site'}</span>
+            <div class="share-btns">
+              <button type="button" class="btn-sm btn-primary" onclick="app.shareNative('${mode}')">${ICONS.share} Partager</button>
+              <a href="${waHref}" target="_blank" rel="noopener noreferrer"><button type="button" class="btn-sm">${ICONS.whatsapp} <span class="hide-xs">WhatsApp</span></button></a>
+              <a href="${xHref}" target="_blank" rel="noopener noreferrer"><button type="button" class="btn-sm">${ICONS.x} <span class="hide-xs">X</span></button></a>
+              <a href="${fbHref}" target="_blank" rel="noopener noreferrer"><button type="button" class="btn-sm">${ICONS.facebook} <span class="hide-xs">Facebook</span></button></a>
+              <a href="${liHref}" target="_blank" rel="noopener noreferrer"><button type="button" class="btn-sm">${ICONS.linkedin} <span class="hide-xs">LinkedIn</span></button></a>
+              <button type="button" class="btn-sm" onclick="app.copyShareText('${mode}')">${ICONS.copy} <span class="hide-xs">Copier</span></button>
+            </div>
+          </div>
+        `;
+      },
+
+      async shareNative(mode = 'result') {
+        const url = this.getShareUrl();
+        const text = mode === 'result' ? this.buildResultShareText() : this.buildSiteShareText();
+        const title = mode === 'result' ? 'Mon résultat VoteAveugle 2027' : 'VoteAveugle 2027 — Comparateur à l\'aveugle';
+
+        if (navigator.share) {
+          try {
+            await navigator.share({ title, text, url });
+            return;
+          } catch (e) {
+            if (e && e.name === 'AbortError') return;
+          }
+        }
+        this.copyShareText(mode);
+      },
+
+      copyShareText(mode = 'result') {
+        const url = this.getShareUrl();
+        const base = mode === 'result' ? this.buildResultShareText() : this.buildSiteShareText();
+        const text = `${base} ${url}\nRéseaux : @voteaveugle2027`;
         navigator.clipboard?.writeText(text).then(
-          () => this.toast('Texte de partage copié !'),
+          () => this.toast(mode === 'result' ? 'Résultat & lien copiés !' : 'Lien du site copié !'),
           () => this.toast('Impossible de copier automatiquement.')
         );
       },
 
-      downloadResultsPNG() {
+      buildResultsCanvas() {
         const ranking = this.computeRanking();
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
@@ -3773,7 +3896,35 @@
         ctx.fillStyle = '#64748b';
         ctx.font = '20px sans-serif';
         ctx.fillText('Consultation citoyenne sans pub · voteaveugle2027.fr · @voteaveugle2027', 72, 1290);
+        return canvas;
+      },
 
+      downloadResultsPNG() {
+        const canvas = this.buildResultsCanvas();
+        if (navigator.canShare && typeof File !== 'undefined' && canvas.toBlob) {
+          canvas.toBlob(async (blob) => {
+            if (blob) {
+              const file = new File([blob], 'voteaveugle-2027-resultat.png', { type: 'image/png' });
+              if (navigator.canShare({ files: [file] })) {
+                try {
+                  await navigator.share({
+                    title: 'Mon résultat VoteAveugle 2027',
+                    text: `${this.buildResultShareText()} ${this.getShareUrl()}`,
+                    files: [file]
+                  });
+                  return;
+                } catch (e) {
+                  if (e && e.name === 'AbortError') return;
+                }
+              }
+            }
+            const a = document.createElement('a');
+            a.download = 'voteaveugle-2027-resultat.png';
+            a.href = canvas.toDataURL('image/png');
+            a.click();
+          }, 'image/png');
+          return;
+        }
         const a = document.createElement('a');
         a.download = 'voteaveugle-2027-resultat.png';
         a.href = canvas.toDataURL('image/png');
