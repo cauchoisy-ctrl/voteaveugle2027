@@ -22,6 +22,26 @@ const ARCHIVES_DIR = path.join(DATA_DIR, 'archives');
 const CSV_PATH = path.join(DATA_DIR, 'veille_candidats.csv');
 const STATE_PATH = path.join(DATA_DIR, 'veille_fetched_state.json');
 const QUEUE_PATH = path.join(DATA_DIR, 'veille_a_traiter.json');
+const INCOMING_DIR = path.resolve(ROOT, '..', 'rapports-veille', 'entrantes');
+
+function loadEnvLocal() {
+  const envPath = path.join(ROOT, '.env.local');
+  if (!fs.existsSync(envPath)) return;
+  for (const rawLine of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('#')) continue;
+    const eq = line.indexOf('=');
+    if (eq === -1) continue;
+    const key = line.slice(0, eq).trim();
+    let val = line.slice(eq + 1).trim();
+    if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+      val = val.slice(1, -1);
+    }
+    if (!(key in process.env)) process.env[key] = val;
+  }
+}
+
+loadEnvLocal();
 
 const CSV_COLUMNS = [
   'section',
@@ -246,11 +266,18 @@ async function runFetch() {
 
   if (added.length > 0) {
     appendRowsToCsv(added);
+    fs.mkdirSync(INCOMING_DIR, { recursive: true });
+    const dailyCsvPath = path.join(INCOMING_DIR, `VoteAveugle 2027 — Veille ${dateStr}.csv`);
+    let dailyCsv = CSV_COLUMNS.join(',') + '\r\n';
+    for (const row of added) {
+      dailyCsv += CSV_COLUMNS.map((k) => csvEscape(row[k] ?? '')).join(',') + '\r\n';
+    }
+    fs.writeFileSync(dailyCsvPath, dailyCsv, 'utf8');
     const updatedQueue = Array.isArray(queue) ? queue.concat(added) : added;
     writeJson(QUEUE_PATH, updatedQueue);
     setGithubOutput('HAS_CHANGES', 'true');
     setGithubOutput('ADDED_COUNT', String(added.length));
-    console.log(`${added.length} nouvelle(s) entrée(s) ajoutée(s) à data/veille_candidats.csv et data/veille_a_traiter.json.`);
+    console.log(`${added.length} nouvelle(s) entrée(s) ajoutée(s) à data/veille_candidats.csv, ${dailyCsvPath} et data/veille_a_traiter.json.`);
   } else {
     setGithubOutput('HAS_CHANGES', 'false');
     setGithubOutput('ADDED_COUNT', '0');
