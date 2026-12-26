@@ -12,9 +12,9 @@
 ```text
 Bonjour [Prénom / Pseudo],
 
-Je suis indépendant et je viens de lancer VoteAveugle 2027 : un test gratuit où l'on répond à 15 ou 30 cas concrets du quotidien sans voir ni nom ni parti avant le résultat final (13 candidats par ordre alphabétique, 0 pub, 0 cookie, calcul dans le navigateur).
+Je suis indépendant et je viens de lancer VoteAveugle 2027 : un test gratuit où l'on répond à 7 questions aléatoires tirées parmi 45 cas concrets du quotidien sans voir ni nom ni parti avant chaque clic (13 candidats par ordre alphabétique, 0 pub, 0 cookie, calcul dans le navigateur).
 
-Il y a un « Comparatif Miroir » qui plaît bien en live : on répond d'abord en langage simple (« Vie quotidienne »), puis sur les mesures formulées comme dans la loi (« Programmes & Lois »), et on voit si les mots changent le classement.
+Il est aussi référencé en open source (GitHub) et sur data.gouv.fr, et propose un mode « Vie quotidienne » (langage simple) ou « Programmes & Lois » (mesures officielles).
 
 Si ça t'inspire une petite séquence avec ton chat : https://voteaveugle2027.fr/?src=twitch
 (C'est une consultation participative, non une étude d’opinion représentative — rien à vendre, juste un outil civique ouvert.)
@@ -36,7 +36,7 @@ Bonjour [Prénom / Pseudo],
 
 Dans le cadre de la présidentielle 2027, j'ai construit un petit outil civique indépendant et gratuit : https://voteaveugle2027.fr/?src=youtube
 
-Le principe : tester l'effet des étiquettes politiques. L'utilisateur répond à 15 ou 30 cas concrets à l'aveugle (mode « Vie quotidienne » sans jargon, puis mode « Programmes & Lois »), sans aucun nom ni logo avant le résultat final.
+Le principe : tester l'effet des étiquettes politiques. L'utilisateur répond à 7 questions aléatoires tirées parmi 45 cas concrets à l'aveugle (mode « Vie quotidienne » sans jargon, ou mode « Programmes & Lois »), sans aucun nom ni logo avant son clic.
 
 Transparence technique : 100 % côté navigateur, 0 compte, 0 pub, 0 cookie, 13 candidats classés par ordre alphabétique, consultation participative non représentative (non une étude d’opinion représentative).
 
@@ -51,7 +51,7 @@ Yoan — contact@voteaveugle2027.fr
 ## Profil C — DM court (X / Instagram / Discord pro) — Format 4 lignes
 
 ```text
-Salut [Pseudo] ! Je viens de lancer VoteAveugle 2027 : un test à l'aveugle sur 15 ou 30 cas concrets (0 pub, 0 cookie, 13 candidats, pas de nom ni parti avant la fin). En live avec le chat, le « Comparatif Miroir » (langage simple vs mesures officielles) marche super bien : https://voteaveugle2027.fr/?src=twitch
+Salut [Pseudo] ! Je viens de lancer VoteAveugle 2027 : un test à l'aveugle en 2 min (7 questions tirées parmi 45 cas concrets, 0 pub, 0 cookie, 13 candidats, pas de nom ni parti avant de cliquer). En live avec le chat, le format est super dynamique : https://voteaveugle2027.fr/?src=twitch
 ```
 
 ---

@@ -14,7 +14,7 @@ Présidentielle 2027 : et si vous choisissiez un programme, pas un visage ou un 
 
 Face aux débats télévisés et aux étiquettes partisanes, il est souvent difficile de savoir ce que proposent réellement les candidats sur votre fiche de paie, votre logement, la santé ou les retraites.
 
-Sur VoteAveugle 2027, vous répondez à 15 ou 30 cas concrets du quotidien sans voir aucun nom de candidat. Ce n'est qu'à la fin que vous découvrez votre compatibilité réelle avec les 13 candidats déclarés (classés par ordre alphabétique, actualisés jusqu'à la liste officielle du 12 mars 2027).
+Sur VoteAveugle 2027, vous répondez à 7 questions aléatoires parmi 45 cas concrets (2 à 3 min) du quotidien sans voir aucun nom de candidat. Ce n'est qu'à la fin que vous découvrez votre compatibilité réelle avec les 13 candidats déclarés (classés par ordre alphabétique, actualisés jusqu'à la liste officielle du 12 mars 2027).
 
 Deux façons de faire le test :
 - Mode « Vie quotidienne » : situations concrètes, zéro jargon politique.
@@ -41,7 +41,7 @@ Option B : Supprimer les limites de construction sur les terrains, suspendre l'i
 Option C : Encadrer strictement les loyers dans les villes chères et lancer une construction massive de logements sociaux.
 Option D : Donner la priorité à l'urgence sociale avec 30 000 places d'hébergement pour ne laisser personne à la rue.
 
-Dites votre lettre (A, B, C ou D) en commentaire sans nommer de parti, et découvrez votre compatibilité complète sur 15 ou 30 cas concrets : https://voteaveugle2027.fr/?src=fb
+Dites votre lettre (A, B, C ou D) en commentaire sans nommer de parti, et découvrez votre compatibilité complète sur 7 questions aléatoires parmi 45 cas concrets (2 à 3 min) : https://voteaveugle2027.fr/?src=fb
 
 (Comparateur à l'aveugle indépendant sur sources officielles — consultation citoyenne participative non représentative de l'électorat français, ne constitue pas une enquête d’opinion représentative.)
 ```
@@ -64,7 +64,7 @@ C'est précisément ce que permet de tester le Comparatif Miroir de VoteAveugle 
 
 Tout se calcule sur votre appareil : aucun compte, aucune collecte d'opinion personnelle, aucun cookie publicitaire.
 
-Tester le Comparatif Miroir (gratuit, 15 ou 30 cas concrets) : https://voteaveugle2027.fr/?src=fb
+Tester le Comparatif Miroir (gratuit, 7 questions aléatoires parmi 45 cas concrets (2 à 3 min)) : https://voteaveugle2027.fr/?src=fb
 
 (Consultation citoyenne participative sur base volontaire — résultats non représentatifs de l'électorat français, ne constitue pas une enquête d’opinion représentative.)
 ```
