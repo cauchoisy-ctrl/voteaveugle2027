@@ -180,7 +180,7 @@ async function runFetch() {
   if (!apiKey) {
     throw new Error('Variable d’environnement GEMINI_API_KEY manquante.');
   }
-  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+  const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
   const dateStr = todayIsoParis();
 
   const prompt = [
