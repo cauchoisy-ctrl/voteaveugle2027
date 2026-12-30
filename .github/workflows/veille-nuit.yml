@@ -43,7 +43,7 @@ jobs:
           git checkout -B "$BRANCH"
           git add data/veille_candidats.csv data/veille_fetched_state.json data/veille_a_traiter.json
           git commit -m "chore(veille): +${ADDED_COUNT} nouveauté(s) du ${DATE_TAG}"
-          git push --force-with-lease -u origin "$BRANCH"
+          git push --force -u origin "$BRANCH"
 
           BODY_FILE="$(mktemp)"
           {
